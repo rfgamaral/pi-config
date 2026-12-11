@@ -4,16 +4,16 @@
     "enabled": true
   },
   "defaultModel": "claude-opus-5-5",
-  "defaultProvider": "anthropic",
+  "defaultProvider": "claude-code",
   "defaultThinkingLevel": "high",
   "defaultTools": [
     "+codemode"
   ],
   "enabledModels": [
-    "anthropic/claude-fable-5-2",
-    "anthropic/claude-opus-5-5",
-    "anthropic/claude-sonnet-5-5",
-    "anthropic/claude-haiku-5-5",
+    "claude-code/claude-fable-5-2",
+    "claude-code/claude-opus-5-5",
+    "claude-code/claude-sonnet-5-5",
+    "claude-code/claude-haiku-5-5",
     "openai-codex/gpt-6.2-astra",
     "openai-codex/gpt-6.2-sol",
     "openai-codex/gpt-6.1-terra",
@@ -21,7 +21,7 @@
   ],
   "hideThinkingBlock": true,
   "longTermMemory": {
-    "summaryModel": "anthropic/claude-sonnet-5-5"
+    "summaryModel": "claude-code/claude-sonnet-5-5"
   },
   "npmCommand": [
     "fnm",
