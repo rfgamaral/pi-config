@@ -39,6 +39,7 @@
     "npm:pi-system-one"
   ],
   "quietStartup": "header",
+  "radiusIntroShown": true,
   "terminal": {
     "showTerminalProgress": true
   },
