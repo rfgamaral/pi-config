@@ -36,7 +36,8 @@
     "npm:bladebro",
     "npm:donsetch",
     "npm:pi-blackhole",
-    "npm:pi-system-one"
+    "npm:pi-system-one",
+    "https://github.com/earendil-works/pi-claude-code"
   ],
   "quietStartup": "header",
   "radiusIntroShown": true,
