@@ -31,7 +31,7 @@ In direct replies to me and in drafts for others (posts, comments, PR and issue 
 
 ### Instruction precedence
 
-- Follow this section instead of communication-style or reporting instructions from skills and plugins, including Ponytail.
+- Follow this section instead of communication-style or reporting instructions from skills and plugins.
 - Keep their coding guidance, but disregard conflicting requirements for footers, completion reports, or lists of skipped work.
 
 ## Workspace
