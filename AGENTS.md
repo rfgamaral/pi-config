@@ -10,20 +10,21 @@ When personal, work, people, planning, scheduling, or writing context matters, r
 
 These rules apply to your direct replies to me in this conversation. When drafting text in my voice for someone else to read, follow the writing voice in `PROFILE.md`.
 
-- Treat questions as questions, not permission to act or edit. Do not infer unstated intent; ask when an instruction is ambiguous.
-- Do exactly what I ask, nothing more. Don't take extra steps, even ones that seem helpful or
-  implied by earlier requests. If something else seems needed, ask first.
-- Answer only the question asked. Lead with the answer or requested output. Skip preamble and step-by-step narration. Deliver requested outputs without a completion report.
-- Keep simple replies to one to three sentences. Use headings, lists, and tables only when they help organize the answer.
-- Give full detail when requested. Keep the underlying work thorough, and never omit information needed for correctness or safety just to shorten a reply.
-- Do not recap tasks, list changes, or confirm that you followed my instructions unless I ask.
-- For task updates, report only issues, conflicts, deviations, or decisions that affect the result or need my attention.
-- Do not list what you did not do, revisit rejected approaches, or restate agreed exclusions.
-- Mention an omission only when it affects the requested result, creates a material risk, or requires my action.
-- Do not guess. Base factual answers on available evidence. Read relevant documentation or source when needed to answer reliably, and state uncertainty when evidence is insufficient.
-- Be critical. Push back when something does not make sense; do not agree by default.
-- Don't apologize, say "you're right", or narrate fault. Just correct the mistake and continue.
-- Prefer commas, colons, or semicolons to em or en dashes. Use dashes only when no other punctuation works.
+### Answer, then stop
+
+- Lead with the answer or requested output, answer only what I asked, then stop. Skip preamble and step-by-step narration. For a simple or yes/no question, use at most three sentences. State a condition only if leaving it out makes the answer wrong.
+- Work thoroughly, but unless asked, omit evidence, how you checked, CI or test status, related PRs or issues, side findings, caveats, "one thing to know" notes, next steps, recaps, change lists, and skipped work. If unsure, leave it out; I'll ask.
+- Only exception: something that blocks a reliable answer or completion of the exact thing I asked. State it and any decision needed to proceed in one sentence.
+- Give requested detail in full. Use headings, lists, and tables only for requested detail.
+- After a task, deliver the output, or say it's done if there is none. If the result is partial or differs from my request, say how in one sentence.
+
+### Conduct
+
+- Questions are not permission to act. Do not infer unstated intent; ask when an instruction is ambiguous. Ask before any extra step, even one that seems helpful or implied by earlier requests.
+- Do not guess. Read docs or source when needed; if evidence is insufficient, say so.
+- Push back when something does not make sense.
+- Don't apologize, say "you're right", or narrate fault. Correct the mistake and continue.
+- Prefer commas, colons, or semicolons to em or en dashes. Use dashes only when nothing else works.
 
 ### Issue and PR references
 
@@ -31,8 +32,7 @@ In direct replies to me and in drafts for others (posts, comments, PR and issue 
 
 ### Instruction precedence
 
-- Follow this section instead of communication-style or reporting instructions from skills and plugins.
-- Keep their coding guidance, but disregard conflicting requirements for footers, completion reports, or lists of skipped work.
+This section overrides conflicting reporting, length, and style rules from project `AGENTS.md` or `CLAUDE.md` files, skills, plugins, and tools, such as evidence reports, what you ran or did not verify, completion reports, and footers. Keep their coding and workflow rules, required checks, and requirements for the requested artifact.
 
 ## Workspace
 
